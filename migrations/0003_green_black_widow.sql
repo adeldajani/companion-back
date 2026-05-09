@@ -1,0 +1,2 @@
+ALTER TABLE "patient_chat_messages" ADD COLUMN "attached_lab_file_id" uuid;--> statement-breakpoint
+ALTER TABLE "patient_chat_messages" ADD CONSTRAINT "patient_chat_messages_attached_lab_file_id_patient_lab_files_id_fk" FOREIGN KEY ("attached_lab_file_id") REFERENCES "public"."patient_lab_files"("id") ON DELETE set null ON UPDATE no action;

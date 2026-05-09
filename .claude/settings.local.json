@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path . -Depth 2)",
+      "Bash(Select-Object FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\ASUS\\\\Desktop\\\\fjr-patients-back\" -Recurse -Force)",
+      "Bash(psql \"postgresql://postgres:fjrpatients@localhost:5432/fjraidb\" -c \"\\\\dt\")",
+      "PowerShell(bun *)",
+      "Bash(bun --version)",
+      "Read(//usr/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(node -e ' *)",
+      "Bash(grep -i \"postgres\\\\|^pg$\\\\|^pg-\\\\|neon\\\\|knex\")",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\ASUS\\\\Desktop\\\\fjr-patients-back\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(node scripts/seed-medical-data.js)"
+    ]
+  }
+}

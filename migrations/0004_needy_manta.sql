@@ -1,0 +1,1 @@
+ALTER TABLE "patient_chat_messages" ADD COLUMN "citations" jsonb;
